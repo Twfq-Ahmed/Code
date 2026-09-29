@@ -64,4 +64,10 @@ logs/
 .env.local
 .env.*.local
 
+# postman files
+*.yaml
+*postman/
+.*postman/
+
 coding-interview-university/
+codeforces.txt
