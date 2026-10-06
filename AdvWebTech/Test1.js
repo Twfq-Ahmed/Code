@@ -130,5 +130,6 @@ const person = {
   money: 10,
 };
 
-const { name, age, money } = person;
-console.log(name, age, money);
+//const { name, age, money } = person; //instead we can write-
+const { name: newName, age: newAge, money: newMoney } = person;
+console.log("Name: " + newName, "Age: " + newAge, "Money: $" + newMoney);
