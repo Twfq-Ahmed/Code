@@ -133,3 +133,34 @@ const person = {
 //const { name, age, money } = person; //instead we can write-
 const { name: newName, age: newAge, money: newMoney } = person;
 console.log("Name: " + newName, "Age: " + newAge, "Money: $" + newMoney);
+
+//  Spread
+const testArr = [20, 30, 40, 50, 60];
+function test(a, b, c, d, e) {
+  return a + b + c + d + e;
+}
+console.log(test(...testArr));
+
+const university = {
+  name: "AIUB",
+  location: "Kuril",
+};
+
+const universityE = {
+  ...university,
+  creditFee: 8000,
+};
+
+console.log(
+  "University info: \nName: " +
+    university.name +
+    "\nLocation: " +
+    university.location +
+    "\n" +
+    "Extended university info: \nCredit Fee: " +
+    universityE.name +
+    "\nLocation: " +
+    universityE.location +
+    "\n" +
+    universityE.creditFee,
+);

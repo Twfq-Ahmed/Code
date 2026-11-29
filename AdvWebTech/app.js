@@ -12,5 +12,7 @@
 
 //  ESM
 
-import { log } from "./logger.js";
-log("ES Modules working");
+// import { log } from "./logger.js";
+// log("ES Modules working");
+
+const path = require("node:path");

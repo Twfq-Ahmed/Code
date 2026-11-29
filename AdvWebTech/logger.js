@@ -23,3 +23,11 @@ export function log(message) {
   //  http request for simplicity we are just printing to see if it works
   console.log(message);
 }
+
+//  Module Wrapper Function
+//  at runtime node.js converts the code into function as follows
+// (function (exports, require, module, __filename, __dirname) {
+//   export function l(m) {
+//     console.log(m);
+//   }
+// });
