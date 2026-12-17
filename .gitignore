@@ -71,3 +71,8 @@ logs/
 
 coding-interview-university/
 codeforces.txt
+
+#vs_code
+.vscode/   
+.vscode/launch.json
+.vscode/tasks.json   
